@@ -11,7 +11,7 @@ Select yours, and enter password then click the **_Join button_**! The module wi
 _**Note:** If the given Paradox Password is wrong, you can Reset the Wi-fi settings by holding the Reset button for 10sec_
  <br/> 
 <br/>
-<img src="https://github.com/HomeKidd/ESP8266-HomeKit-WeatherUnderGround-PWS/raw/master/images/wunder_wifi.PNG" width="350"> <br/> 
+<img src="https://github.com/HomeKidd/ESP8266-HomeKit-WeatherUnderGround-PWS/raw/master/images/wundefr_wifi.PNG" width="350"> <br/> 
 
 # HomeKit Setup
 
@@ -26,7 +26,7 @@ Default  HomeKit code is `714-01-856`.
 Also You can scan this HomeKit QR code:
 
 <br/>
-<img src="https://github.com/HomeKidd/HomeKidd/ESP8266-HomeKit-Paradox-Alarm-System/raw/master/images/paradox_qrcode.png" width="250"> <br/>
+<img src="https://github.com/HomeKidd/ESP8266-HomeKit-Paradox-Alarm-System/raw/master/images/paradox_qrcode.png" width="250"> <br/>
 
 In your iOS device, open Home App and follow normal steps to add a new accessory.<br/> Pairing setup takes about 30 seconds.<br/><br/>
 
