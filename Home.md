@@ -5,10 +5,10 @@ This project is still work in progress and it uses a, ESP8266 based board (NodeM
 
 # Supported devices:
 
-* Paradox SP4000 v4.2 - _(Tested)_
-* Paradox SP5500 - _(Tested)_
-* Paradox SP6000 V4.0 - _(Tested)_
-* Paradox SP7000 - _(Tested)_
-* Paradox SP65 - _(Tested)_
+* Paradox SP4000 v4.2 - _(NOT Tested)_
+* Paradox SP5500 - _(NOT Tested)_
+* Paradox SP6000 V4.0 - _(NOT Tested)_
+* Paradox SP7000 - _(NOT Tested)_
+* Paradox SP65 - _(NOT Tested)_
 * Paradox MG5050 - _(Tested)_
-* Paradox MG5000 - _(Tested)_
+* Paradox MG5000 - _(NOT Tested)_
