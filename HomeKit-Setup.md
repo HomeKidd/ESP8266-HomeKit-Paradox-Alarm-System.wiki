@@ -26,7 +26,7 @@ Default  HomeKit code is `714-01-856`.
 Also You can scan this HomeKit QR code:
 
 <br/>
-<img src="https://github.com/HomeKidd/ESP8266-HomeKit-Weather-Station-BME280/raw/master/images/paradox_qrcode.png" width="250"> <br/>
+<img src="https://github.com/HomeKidd/HomeKidd/ESP8266-HomeKit-Paradox-Alarm-System/raw/master/images/paradox_qrcode.png" width="250"> <br/>
 
 In your iOS device, open Home App and follow normal steps to add a new accessory.<br/> Pairing setup takes about 30 seconds.<br/><br/>
 
