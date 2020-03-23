@@ -11,24 +11,18 @@
 ## v2.x.x PCB
 
 [ESP12F/E](http://s.click.aliexpress.com/e/tYpdwzsk)<br/>
-[Bosch BME280](http://s.click.aliexpress.com/e/uTY0Z6C)<br/>
-[BH1750](https://s.click.aliexpress.com/e/_dTwkemh)<br/>
-[VEML6075](https://s.click.aliexpress.com/e/_dUdeNIj)<br/>
-[MISOL Rain Gauge](https://s.click.aliexpress.com/e/_dYOWPMF)<br/>
 [SMD 0805 resistors](http://s.click.aliexpress.com/e/4hCSevX6)<br/>
 [SMD 0805 capacitors](http://s.click.aliexpress.com/e/4gOb5eGu)<br/>
 [AMS1117-3.3](http://s.click.aliexpress.com/e/25h0rqkC)<br/>
 [2.54mm header](http://s.click.aliexpress.com/e/NN7BW6q4)<br/>
 [JST HX2.54 4P](https://s.click.aliexpress.com/e/_dXoUj9x)<br/>
-[5.5x2.1 DC Jack](http://s.click.aliexpress.com/e/lqaMrxXE)<br/>
-[DC Power Supply](http://s.click.aliexpress.com/e/cOZG8tR2)<br/>
-[8010 5V DC Fan](https://s.click.aliexpress.com/e/_dXzg6kJ)<br/>
+
 
 
 **You can download the PCB Gerber files **or order the PCB** from [here](https://www.pcbway.com/project/shareproject/ESP8266_native_Apple_HomeKit_Paradox_Alarm_System.html).**
 
-<img border="0" alt="" src="https://github.com/HomeKidd/ESP8266-HomeKit-WeatherUnderGround-PWS/raw/master/images/Wunder_PCB_front.png" width="300">
-<img border="0" alt="" src="https://github.com/HomeKidd/ESP8266-HomeKit-WeatherUnderGround-PWS/raw/master/images/Wunder_PCB_back.png" width="300">
+<img border="0" alt="" src="https://github.com/HomeKidd/ESP8266-HomeKit-Paradox-Alarm-System/raw/master/images/paradox_PCB_front.png" width="300">
+<img border="0" alt="" src="https://github.com/HomeKidd/ESP8266-HomeKit-Paradox-Alarm-System/raw/master/images/paradox_PCB_back.png" width="300">
 
 
 |  Prefix |     Value     |    Package    |
@@ -36,7 +30,7 @@
 |  R1  |  10K Ω   |  SMD 0805   |
 |  R2   |  10K Ω   |  SMD 0805   |
 |  R3   |  1K Ω   |  SMD 0805   |
-| R4   |  4.7K Ω   |  SMD 0805   |
+| R4   |  56 Ω   |  SMD 0805   |
 |  C1   | 100nF   |  SMD 0805   |
 |  C2   |  10uF   |  SMD 0805   |
 |  C3   |  10uF   |  SMD 0805   |
