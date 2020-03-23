@@ -8,7 +8,7 @@
 
 <a href="https://www.pcbway.com/project/shareproject/ESP8266_native_Apple_HomeKit_Paradox_Alarm_System.html"><img src="https://www.pcbway.com/project/img/images/frompcbway.png" alt="PCBWay HomeKit PWS" from="=Pcbway"/></a>
 
-## v2.x.x PCB
+## You can download the PCB Gerber files **or order the PCB** from [here](https://www.pcbway.com/project/shareproject/ESP8266_native_Apple_HomeKit_Paradox_Alarm_System.html)
 
 [ESP12F/E](http://s.click.aliexpress.com/e/tYpdwzsk)<br/>
 [SMD 0805 resistors](http://s.click.aliexpress.com/e/4hCSevX6)<br/>
@@ -17,9 +17,6 @@
 [2.54mm header](http://s.click.aliexpress.com/e/NN7BW6q4)<br/>
 [JST HX2.54 4P](https://s.click.aliexpress.com/e/_dXoUj9x)<br/>
 
-
-
-**You can download the PCB Gerber files **or order the PCB** from [here](https://www.pcbway.com/project/shareproject/ESP8266_native_Apple_HomeKit_Paradox_Alarm_System.html).**
 
 <img border="0" alt="" src="https://github.com/HomeKidd/ESP8266-HomeKit-Paradox-Alarm-System/raw/master/images/paradox_PCB_front.png" width="300">
 <img border="0" alt="" src="https://github.com/HomeKidd/ESP8266-HomeKit-Paradox-Alarm-System/raw/master/images/paradox_PCB_back.png" width="300">
