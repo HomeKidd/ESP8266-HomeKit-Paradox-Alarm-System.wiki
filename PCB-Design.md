@@ -31,23 +31,21 @@
 |  R2   |  10K Ω   |  SMD 0805   |
 |  R3   |  1K Ω   |  SMD 0805   |
 | R4   |  56 Ω   |  SMD 0805   |
-|  C1   | 100nF   |  SMD 0805   |
-|  C2   |  10uF   |  SMD 0805   |
+|  C1   | 100uF   |  SMD 10x10.5   |
+|  C2   |  100nF   |  SMD 0805   |
 |  C3   |  10uF   |  SMD 0805   |
 |  C4   |  100nF   |  SMD 0805   |
-|  U1   |  AMS1117-3.3   |  SOT223   |
-|  D1   |  1N4007   |  SOD-123F  |
-|  Reset   |  Tactile Button   |  6x6x7mm |
-|  Serial   |  2.54mm 4P header   | (optional)   |
-|  PW1   |  DC Jack   |5.5x2.1mm   |
+|  C5   |  330uF   |  SMD 6.3x7.7   |
+|  L1   |  330uh   |  SMD 7.3x7.3 CDRH74   |
+|  U1   |  LM2575S-5.0   |  TO263-5   |
+|  U2   |  AMS1117-3.3   |  SOT223   |
+|  D1   |  1N5819   |  SOD-123F  |
+|  Reset   |  SMD Button   | 4P L6.2 W6.2 P4.50 LS9.0 |
+|  Debug   |  2.54mm 5P header   | (optional)   |
 |  Q2   |  2N7002  | SOT23-3   |
-|  Rain   |  RJ11  | RJ11 6P6C   |
-|  BME280   | Connector  | JST XH2.54 4P   |
-|  BH1750   | Connector  | JST XH2.54 4P   |
-|  VEML6075   | Connector  | JST XH2.54 4P   |
-|  FAN   | Connector  | JST XH2.54 2P   |
-|  ESP8266  | (optional)  | - |
-|  Wemos D1 Mini  | (optional)  | - |
+|  B1   | SMD Buzzer  | SMD 9032  |
+|  Status   | SMD LED (red)  | SMD 0805  |
+|  ESP12E/F/S or ESP07S  | -  | - |
 ------
 
 [![paypal](https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=CEYEK69ZYG69S&source=url)
