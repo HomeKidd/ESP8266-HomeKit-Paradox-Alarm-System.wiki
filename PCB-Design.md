@@ -15,7 +15,15 @@
 [SMD 0805 capacitors](http://s.click.aliexpress.com/e/4gOb5eGu)<br/>
 [AMS1117-3.3](http://s.click.aliexpress.com/e/25h0rqkC)<br/>
 [2.54mm header](http://s.click.aliexpress.com/e/NN7BW6q4)<br/>
-[JST HX2.54 4P](https://s.click.aliexpress.com/e/_dXoUj9x)<br/>
+[KF2510 4P Female](https://s.click.aliexpress.com/e/_dYflmok)<br/>
+[SMD0805 LED (red)](https://s.click.aliexpress.com/e/_dSrUGXK)<br/>
+[6x6x2.5 SMD button](https://s.click.aliexpress.com/e/_dV53ICk)<br/>
+[MAX232 SOIC16](https://s.click.aliexpress.com/e/_dTGUmP2)<br/>
+[330uH Coil](https://s.click.aliexpress.com/e/_dYkiMle)<br/>
+[6.3v 330uf Capacitor 6x7mm](https://s.click.aliexpress.com/e/_d7mQg9W)<br/>
+[100uF Capacitor 10x10.5](https://s.click.aliexpress.com/e/_dSTBgHm)<br/>
+[9032 SMD Buzzer](https://s.click.aliexpress.com/e/_d6jMt9a)<br/>
+[LM2575S-5.0](https://s.click.aliexpress.com/e/_dYBZbvE)<br/>
 
 
 <img border="0" alt="" src="https://github.com/HomeKidd/ESP8266-HomeKit-Paradox-Alarm-System/raw/master/images/paradox_PCB_front.png" width="300">
@@ -44,6 +52,8 @@
 |  B1   | SMD Buzzer  | SMD 9032  |
 |  Status   | SMD LED (red)  | SMD 0805  |
 |  ESP12E/F/S or ESP07S  | -  | - |
+|  OUT  | Connector + Wire | KF2510 4P |
+
 ------
 
 [![paypal](https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=CEYEK69ZYG69S&source=url)
