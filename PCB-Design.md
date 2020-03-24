@@ -10,6 +10,8 @@
 
 ## You can download the PCB Gerber files **or order the PCB** from [here](https://www.pcbway.com/project/shareproject/ESP8266_native_Apple_HomeKit_Paradox_Alarm_System.html)
 
+[Hot Air Soldering Gun](https://s.click.aliexpress.com/e/_dSfhnwg)<br/>
+
 [ESP12F/E](http://s.click.aliexpress.com/e/tYpdwzsk)<br/>
 [SMD 0805 resistors](http://s.click.aliexpress.com/e/4hCSevX6)<br/>
 [SMD 0805 capacitors](http://s.click.aliexpress.com/e/4gOb5eGu)<br/>
