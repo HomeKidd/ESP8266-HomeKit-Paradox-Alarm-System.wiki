@@ -10,7 +10,17 @@
 
 ## You can download the PCB Gerber files **or order the PCB** from [here](https://www.pcbway.com/project/shareproject/ESP8266_native_Apple_HomeKit_Paradox_Alarm_System.html)
 
+## Tools
+
+Since these projects are involve some **soldering** I highly recommend to buy a soldering iron before starting assemble it! Personally I'm using a [10$ one](https://s.click.aliexpress.com/e/_dYdgx8W) from Aliexpress, but since I have to solder SMD parts for the PCBs I've ordered a Soldering station like in the picture 😄 
+[Soldering Iron](https://s.click.aliexpress.com/e/_dYdgx8W)<br/>
+[Soldering Station 1](https://s.click.aliexpress.com/e/_dXBqt1n)<br/>
+[Soldering Station 2](https://s.click.aliexpress.com/e/_dVWOGmN)<br/>
 [Hot Air Soldering Gun](https://s.click.aliexpress.com/e/_dSfhnwg)<br/>
+
+![](https://github.com/HomeKidd/Homekit-WS2812B-controller/raw/master/Images/H4c054335da7d4a5a8981a0c703e1d062l.jpg_350x350.jpg)
+
+## Parts
 
 [ESP12F/E](http://s.click.aliexpress.com/e/tYpdwzsk)<br/>
 [SMD 0805 resistors](http://s.click.aliexpress.com/e/4hCSevX6)<br/>
